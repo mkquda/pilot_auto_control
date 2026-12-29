@@ -81,6 +81,8 @@ public:
       params.uncrossable_bound_departure_validator.enable_developer_marker;
     params_.boundary_types_to_detect = params.uncrossable_bound_departure_validator.boundary_types;
     const auto & p = params.uncrossable_bound_departure_validator;
+    // The checker keeps the height threshold from construction. Copying it here still supplies the
+    // value used when the checker is created on the first map.
     params_.low_boundary.height_threshold_m = p.low_boundary.height_threshold_m;
     params_.low_boundary.footprint_offset.front_m = p.low_boundary.footprint_offset.front_m;
     params_.low_boundary.footprint_offset.rear_m = p.low_boundary.footprint_offset.rear_m;
