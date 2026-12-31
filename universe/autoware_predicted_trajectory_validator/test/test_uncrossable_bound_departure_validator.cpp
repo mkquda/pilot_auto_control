@@ -320,7 +320,7 @@ TEST_F(UncrossableBoundDepartureValidatorTest, LowBoundaryUsesTheFootprintOffset
       return res.is_valid;
     };
 
-  // The border is at the ego z, so its height of 0.0 m is lower than the 0.05 m threshold.
+  // The border is at the road z, so its height of 0.0 m is lower than the 0.05 m threshold.
   auto low_boundary_params = params_;
   auto & low_boundary = low_boundary_params.uncrossable_bound_departure_validator.low_boundary;
   low_boundary.height_threshold_m = 0.05;
